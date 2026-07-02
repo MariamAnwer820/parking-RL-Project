@@ -1,0 +1,15 @@
+# Core RL stack
+gymnasium>=0.29,<1.1
+highway-env>=1.10
+stable-baselines3[extra]>=2.3,<2.5
+torch>=2.1
+
+# Numerics + plotting
+numpy>=1.26
+matplotlib>=3.8
+
+# Notebook extras (optional -- only needed if you run the .ipynb)
+nbformat>=5.9
+ipykernel>=6.29
+ipython>=8.20
+pandas>=2.2
